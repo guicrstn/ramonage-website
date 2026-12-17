@@ -8,6 +8,7 @@ const SERVICE_LABELS: Record<string, string> = {
   "forfait-bois-insert": "Forfait Ramonage : bois / insert",
   "forfait-granules": "Forfait Ramonage : entretien poele a granules",
   "forfait-mixte": "Forfait Ramonage : entretien poele a granules / bois (mixte)",
+  "chaudiere-fioul-gaz": "Chaudière fioul/gaz",
 }
 
 // Public route: notifies the business owner (contact@lbramonage.fr) via SMTP

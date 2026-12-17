@@ -19,6 +19,7 @@ const SERVICE_OPTIONS = [
   "Forfait Ramonage : bois / insert",
   "Forfait Ramonage : entretien poele a granules",
   "Forfait Ramonage : entretien poele a granules / bois (mixte)",
+  "Chaudière fioul/gaz",
 ]
 import { Send, CheckCircle2, Loader2 } from "lucide-react"
 import { toast } from "sonner"
