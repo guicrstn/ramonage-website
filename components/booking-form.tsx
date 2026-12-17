@@ -43,6 +43,7 @@ const serviceTypes = [
   { value: "forfait-bois-insert", label: "Forfait Ramonage : bois / insert" },
   { value: "forfait-granules", label: "Forfait Ramonage : entretien poele a granules" },
   { value: "forfait-mixte", label: "Forfait Ramonage : entretien poele a granules / bois (mixte)" },
+  { value: "chaudiere-fioul-gaz", label: "Chaudière fioul/gaz" },
 ]
 
 const DAYS_FR = ["Lun", "Mar", "Mer", "Jeu", "Ven", "Sam", "Dim"]

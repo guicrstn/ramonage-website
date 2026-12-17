@@ -5,7 +5,7 @@ import { Footer } from "@/components/footer"
 import { CtaSection } from "@/components/cta-section"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
-import { Flame, Wind, Layers, Wrench, CalendarDays, Info, CreditCard, Clock, MapPin } from "lucide-react"
+import { Flame, Wind, Layers, Wrench, CalendarDays, Info, CreditCard, MapPin } from "lucide-react"
 
 export const metadata: Metadata = {
   title: "Grille tarifaire - L.B Ramonage / Fumisterie",
@@ -24,8 +24,7 @@ const forfaits = [
   {
     icon: Wind,
     title: "Ramonage + Entretien poele a granules (AIR)",
-    detail:
-      "Ramonage complet + nettoyage complet du corps de chauffe, extracteur fumees, ventilateur air chaud, echangeurs et remise a zero du compteur.",
+    detail: "Ramonage complet + nettoyage complet du corps de chauffe.",
     price: "215€",
     highlight: true,
   },
@@ -33,8 +32,15 @@ const forfaits = [
     icon: Layers,
     title: "Ramonage + Entretien poele granules/bois (MIXTE)",
     detail:
-      "Ramonage complet + nettoyage complet du corps de chauffe, extracteur fumees, ventilateur air chaud, echangeurs et remise a zero du compteur.",
+      "Ramonage complet + nettoyage complet du corps de chauffe.",
     price: "235€",
+    highlight: false,
+  },
+  {
+    icon: Flame,
+    title: "Chaudière fioul/gaz",
+    detail: "Ramonage conduit, nettoyage corps de chauffe.",
+    price: "110€",
     highlight: false,
   },
   {
@@ -58,10 +64,6 @@ const conditions = [
   {
     icon: CreditCard,
     text: "Reglement accepte : carte bancaire (privilegie), virement ou cheque.",
-  },
-  {
-    icon: Clock,
-    text: "Creneaux d'1 heure par intervention. Premier RDV a 8h, dernier RDV de la journee entre 16h30 et 17h30. Plage indisponible entre 12h et 13h30.",
   },
   {
     icon: Info,
